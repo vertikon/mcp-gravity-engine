@@ -4,11 +4,11 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/ai/core"
-	"github.com/vertikon/mcp-hulk/internal/ai/knowledge"
-	"github.com/vertikon/mcp-hulk/internal/ai/memory"
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-gravity-engine/internal/ai/core"
+	"github.com/vertikon/mcp-gravity-engine/internal/ai/knowledge"
+	"github.com/vertikon/mcp-gravity-engine/internal/ai/memory"
+	"github.com/vertikon/mcp-gravity-engine/internal/domain/entities"
+	"github.com/vertikon/mcp-gravity-engine/pkg/logger"
 	"go.uber.org/zap"
 )
 

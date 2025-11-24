@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/ai/core"
-	"github.com/vertikon/mcp-hulk/internal/mcp/generators"
+	"github.com/vertikon/mcp-gravity-engine/internal/ai/core"
+	"github.com/vertikon/mcp-gravity-engine/internal/mcp/generators"
 )
 
 // GenerateAgentInput represents input for GenerateAgent use case
